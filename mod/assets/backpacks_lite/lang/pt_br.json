@@ -1,0 +1,19 @@
+{
+  "block.backpacks_lite.backpack": "Mochila",
+  "block.backpacks_lite.copper_backpack": "Mochila de Cobre",
+  "block.backpacks_lite.iron_backpack": "Mochila de Ferro",
+  "block.backpacks_lite.gold_backpack": "Mochila de Ouro",
+  "block.backpacks_lite.diamond_backpack": "Mochila de Diamante",
+  "block.backpacks_lite.netherite_backpack": "Mochila de Netherita",
+  "item.backpacks_lite.upgrade_base": "Base de Upgrade",
+  "item.backpacks_lite.pickup_upgrade": "Upgrade de Coleta",
+  "item.backpacks_lite.filter_upgrade": "Upgrade de Filtro",
+  "item.backpacks_lite.magnet_upgrade": "Upgrade de Ímã",
+  "item.backpacks_lite.feeding_upgrade": "Upgrade de Alimentação",
+  "item.backpacks_lite.compacting_upgrade": "Upgrade de Compactação",
+  "item.backpacks_lite.void_upgrade": "Upgrade de Void",
+  "item.backpacks_lite.stack_upgrade_tier_1": "Upgrade de Pilha Nível 1",
+  "item.backpacks_lite.stack_upgrade_tier_2": "Upgrade de Pilha Nível 2",
+  "item.backpacks_lite.stack_upgrade_tier_3": "Upgrade de Pilha Nível 3",
+  "item.backpacks_lite.stack_upgrade_tier_4": "Upgrade de Pilha Nível 4"
+}

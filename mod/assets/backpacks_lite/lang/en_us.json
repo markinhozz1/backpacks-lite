@@ -1,0 +1,19 @@
+{
+  "block.backpacks_lite.backpack": "Backpack",
+  "block.backpacks_lite.copper_backpack": "Copper Backpack",
+  "block.backpacks_lite.iron_backpack": "Iron Backpack",
+  "block.backpacks_lite.gold_backpack": "Gold Backpack",
+  "block.backpacks_lite.diamond_backpack": "Diamond Backpack",
+  "block.backpacks_lite.netherite_backpack": "Netherite Backpack",
+  "item.backpacks_lite.upgrade_base": "Upgrade Base",
+  "item.backpacks_lite.pickup_upgrade": "Pickup Upgrade",
+  "item.backpacks_lite.filter_upgrade": "Filter Upgrade",
+  "item.backpacks_lite.magnet_upgrade": "Magnet Upgrade",
+  "item.backpacks_lite.feeding_upgrade": "Feeding Upgrade",
+  "item.backpacks_lite.compacting_upgrade": "Compacting Upgrade",
+  "item.backpacks_lite.void_upgrade": "Void Upgrade",
+  "item.backpacks_lite.stack_upgrade_tier_1": "Stack Upgrade Tier 1",
+  "item.backpacks_lite.stack_upgrade_tier_2": "Stack Upgrade Tier 2",
+  "item.backpacks_lite.stack_upgrade_tier_3": "Stack Upgrade Tier 3",
+  "item.backpacks_lite.stack_upgrade_tier_4": "Stack Upgrade Tier 4"
+}

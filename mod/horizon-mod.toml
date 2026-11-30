@@ -1,0 +1,13 @@
+id = "backpacks_lite"
+name = "Backpacks Lite"
+version = "0.1.0"
+description = "Mochilas em 6 tiers, upgrades de pilha, compactação, void e alimentação em WASM."
+authors = ["Mark"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "c34697a1048446339cad47610c0817bb042a23271cc2a71e9904def2d23ac47f5c654ed00cd41c4f4f2cc78a11864507098d318e62d15d60389c56c8c293f019"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

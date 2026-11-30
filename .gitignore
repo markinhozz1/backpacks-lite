@@ -1,0 +1,6 @@
+/target
+mod/target
+mod/mod.wasm
+mod/.horizon
+*.hmod.partial
+/dist/*.hmod
