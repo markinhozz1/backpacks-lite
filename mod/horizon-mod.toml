@@ -3,7 +3,6 @@ name = "Backpacks Lite"
 version = "0.1.0"
 description = "Mochilas em 6 tiers, upgrades de pilha, compactação, void e alimentação em WASM."
 authors = ["Mark"]
-license = "MIT"
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
