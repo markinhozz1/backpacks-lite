@@ -1,3 +1,6 @@
 {
-  "parent": "backpacks_lite:block/copper_backpack"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "backpacks_lite:item/copper_backpack"
+  }
 }

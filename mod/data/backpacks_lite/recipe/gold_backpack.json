@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GBG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "B": "backpacks_lite:iron_backpack"
+  },
+  "result": {
+    "id": "backpacks_lite:gold_backpack",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DBD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "B": "backpacks_lite:gold_backpack"
+  },
+  "result": {
+    "id": "backpacks_lite:diamond_backpack",
+    "count": 1
+  }
+}

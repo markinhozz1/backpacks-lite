@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "backpacks_lite:block/backpack"
+    "layer0": "backpacks_lite:item/compacting_upgrade"
   }
 }

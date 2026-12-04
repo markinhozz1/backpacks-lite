@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NBN",
+    "NNN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "B": "backpacks_lite:diamond_backpack"
+  },
+  "result": {
+    "id": "backpacks_lite:netherite_backpack",
+    "count": 1
+  }
+}
